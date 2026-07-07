@@ -1,0 +1,24 @@
+# Fair Haven Multi Resources Limited (FHMR®)
+
+FHMR® is a diversified Nigerian business group providing facility management, real estate, agriculture, mining, solar energy, cleaning supplies, consumables, fumigation, and business consultancy services.
+
+## Key Pages
+
+- Home: /
+- About: /about
+- Services: /services
+- Certifications: /certifications
+- Trusted Partners: /partners
+- Blog & Insights: /blog
+- Contact: /contact
+- Book Appointment: /book-appointment
+
+## Content Notes
+
+The public blog contains both CMS-managed FHMR Admin posts and local FHMR Editorial markdown articles. Service pages include scope, industries served, benefits, process, FAQs, and service-specific metadata.
+
+## Contact
+
+- Email: contactfhmr@gmail.com
+- Phone: 09021370097
+- Address: Block A3, Ambassador Albert I Osakwe House, No 1473, Inner Block Street, Central Area, Abuja
