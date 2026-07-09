@@ -63,7 +63,7 @@ export function organizationJsonLd() {
         url: siteUrl,
         logo: absoluteUrl("/images/logo-enhanced.png"),
         email: "contactfhmr@gmail.com",
-        telephone: "09021370097",
+        telephone: "09169212222",
         address: {
           "@type": "PostalAddress",
           streetAddress: "Block A3, Ambassador Albert I Osakwe House, No 1473, Inner Block Street",
@@ -88,7 +88,7 @@ export function organizationJsonLd() {
         name: "Fair Haven Multi Resources Limited",
         url: siteUrl,
         image: absoluteUrl("/og.png"),
-        telephone: "09021370097",
+        telephone: "09169212222",
         email: "contactfhmr@gmail.com",
         address: {
           "@type": "PostalAddress",

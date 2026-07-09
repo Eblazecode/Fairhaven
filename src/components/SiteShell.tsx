@@ -26,7 +26,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
         <div className="container flex items-center justify-between py-3 text-xs">
           <div className="flex gap-5">
             <span><FontAwesomeIcon icon={faLocationDot} className="mr-2 text-softteal" />{settings?.address || "Central Area, Abuja"}</span>
-            <span><FontAwesomeIcon icon={faPhone} className="mr-2 text-softteal" />{settings?.phone || "09021370097"}</span>
+            <span><FontAwesomeIcon icon={faPhone} className="mr-2 text-softteal" />{settings?.phone || "09169212222"}</span>
             <span><FontAwesomeIcon icon={faEnvelope} className="mr-2 text-softteal" />{settings?.email || "contactfhmr@gmail.com"}</span>
           </div>
           <div className="flex gap-4 text-white">
@@ -78,7 +78,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       </aside>
       <main>{children}</main>
       <Footer settings={settings} />
-      <a href={`https://wa.me/${settings?.whatsapp || "2349021370097"}`} className="whatsapp-pulse fixed bottom-6 right-6 z-40 flex h-16 w-16 items-center justify-center rounded-full bg-[#25D366] text-3xl text-white shadow-2xl shadow-teal/30" aria-label="Chat on WhatsApp">
+      <a href={`https://wa.me/${settings?.whatsapp || "2349169212222"}`} className="whatsapp-pulse fixed bottom-6 right-6 z-40 flex h-16 w-16 items-center justify-center rounded-full bg-[#25D366] text-3xl text-white shadow-2xl shadow-teal/30" aria-label="Chat on WhatsApp">
         <FontAwesomeIcon icon={faWhatsapp} />
       </a>
       <button onClick={() => scrollTo({ top: 0, behavior: "smooth" })} className="fixed bottom-24 right-8 z-40 grid h-10 w-10 place-items-center rounded-full bg-navy text-white shadow-xl" aria-label="Scroll to top">
